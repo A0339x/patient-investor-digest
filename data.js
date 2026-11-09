@@ -3,6 +3,72 @@
 // Manual additions: follow the same object structure and add to the top.
 const DIGESTS = [
   {
+    "id": "11-09-2026",
+    "date": "November 09, 2026",
+    "title": "LP Mastermind\nMarket Update",
+    "subtitle": "What moved this week, what it means for your ranges, and what's worth talking about.",
+    "snapshot": [
+      {
+        "label": "BTC",
+        "value": "-5.1%"
+      },
+      {
+        "label": "ETH",
+        "value": "-7.7%"
+      },
+      {
+        "label": "Volatility",
+        "value": "Choppy, drifting lower"
+      },
+      {
+        "label": "ETH Gas",
+        "value": "~$0.15"
+      }
+    ],
+    "intro": "BTC fell 5.1% and ETH fell 7.7% over the past seven days, and the shocks came from outside crypto as much as inside it. This week's stories touch Average Volume, Asset Selection, Correlation, and TVL. Each one shows how a headline can change what your range earns or risks.",
+    "stories": [
+      {
+        "title": "Nvidia Shock Spills Over: Is Today's Volume an Outlier?",
+        "body": "Nvidia perps -- perpetual futures, trading contracts that track a price with no expiry date -- slid after the company said its board is investigating CEO Jensen Huang's relationship with a woman that intelligence officials identified as a Chinese spy. AI chip stocks then bounced on Friday after a historic global selloff. Shocks like this send traders rushing into every market at once, and swap volume spikes. Krystal shows only today's Volume, so a pool can display a very high APR on a day like this. Keep in mind the Average Volume (45-day) variable: if today's volume is double the 45-day average, volume will likely drift back toward the average, and the APR on screen will fall with it. Pools where Average Volume is close to daily volume give a steadier read.",
+        "spark": "Open one pool you hold in Krystal. Is today's Volume above, near, or below its 45-day average, and what does that tell you about the APR you see on screen?"
+      },
+      {
+        "title": "MEXC Cut Off From the US: Where Do the Swaps Go?",
+        "body": "The US Treasury's FinCEN -- its financial crimes unit -- ordered US institutions to stop all transfers to or from the exchange MEXC. Treasury says MEXC facilitated $16 billion in illicit finance tied to Iran, North Korea and Russia. This is an Asset Selection lesson. Tokens that trade mostly on smaller venues tend to sit far down the market-cap rank, and the lower the rank number, the safer the asset. It is also a Volume story. When traders lose a venue, some of their swaps can move to other places, including onchain pools for mainstream pairs. That bump may be short, so checking Average Volume before treating it as the new normal is a good habit.",
+        "spark": "Look at the lowest-ranked asset in your pools. What is its rank on Coin Market Cap, and how would your position look if the main place it trades got cut off?"
+      },
+      {
+        "title": "BTC and ETH Fell Together: What Did Your Pair Do?",
+        "body": "Vitalik Buterin says ETH should be valued as a store of value, not as a fee-burning token. That follows a proposal to burn a rising share of validator rewards (the payouts to people who stake ETH to secure the network). The proposal was withdrawn last month after pushback. Whatever side you take in that debate, the week's numbers teach a Correlation lesson. ETH fell 7.7% and BTC fell 5.1%, so the two moved down together. If you held an ETH/BTC pair, both sides dropped, and your position took the full fall. In an ETH/USDC pair with a centered range, roughly half of your money sat in USDC, so only about half of the ETH drop hit you. The same logic applies to Range: a range skewed toward USDC cushions a fall further, but it also earns less of the gain if ETH rises.",
+        "spark": "Which pair did you hold this week, and how much did it move compared with ETH's 7.7% drop? Did the result match what you expected from its Correlation?"
+      },
+      {
+        "title": "Web3Auth Moves $5.6M Out of Exposed Wallets",
+        "body": "Web3Auth, a login service for crypto wallets, says it moved $5.6 million out of exposed Keplr wallets before hackers could reach it. Keplr is a wallet used on Cosmos-based chains. Web3Auth also referred to an \"original attacker,\" which suggests some funds were stolen, but it did not explain further. Details are thin, so treat the numbers as early. The lesson sits one layer below Asset Selection. A top-30 asset protects you from a token-specific failure, like a faked or exploited version of a coin. It does not protect the wallet that holds the position. Keep in mind that risk comes in layers: the asset, the pool, and the wallet you sign from.",
+        "spark": "Think about the wallet that holds your LP positions. Is it the same one you use to sign in to other apps, and what would change if it were separate?"
+      },
+      {
+        "title": "All Seven Big Tech Names Opt Out of the OKX-ICE Venue",
+        "body": "Apple and Meta have now joined the others, so all seven of the biggest US tech companies have asked to keep their shares off the planned OKX-ICE venue. ICE is Intercontinental Exchange, the company that owns the NYSE. The headline gives few details on how the venue would work. It still raises a TVL question for anyone who looks at pools that track stock prices. APR is essentially Volume divided by TVL, so a thin pool with a lot of attention can swing wildly. Mental model: $400K of new money into a $500K pool flushes the APR, while the same $400K into a $50M pool barely registers. Stock-linked tokens also tend to rank far from the top 30, so Asset Selection matters here too.",
+        "spark": "If a pool for a stock-linked token showed $500K of TVL, how large a deposit would you consider small enough not to move its APR, and why?"
+      }
+    ],
+    "featured": {
+      "storyIndex": 2,
+      "fromMember": false,
+      "question": "BTC and ETH both fell this week. If you expect more falling days, which pair would you weigh: ETH/BTC, a centered ETH/USDC, or an ETH/USDC range skewed toward USDC?",
+      "choices": [
+        "ETH/BTC, a correlated pair",
+        "Centered ETH/USDC range",
+        "ETH/USDC skewed toward USDC"
+      ],
+      "variable": "Correlation",
+      "workedAnswer": "One way to think about it starts with Correlation. In ETH/BTC, both assets tend to move together, so a drop hits both sides and you keep full exposure to it. In ETH/USDC, the USDC side holds its value, so only the ETH half falls. A range skewed toward USDC cushions a drop further, but it also captures less if ETH rises. The choice turns on how much you trust your read of the market, and Market Sentiment on Coin Market Cap is one place to check it."
+    },
+    "closing": "Which of these stories changed how you look at one of your pools this week? Share the pair, the range, and what you would tweak.",
+    "publishAt": "2026-11-09T09:00:00-08:00"
+  },
+  {
     "id": "11-02-2026",
     "date": "November 02, 2026",
     "title": "LP Mastermind\nMarket Update",
