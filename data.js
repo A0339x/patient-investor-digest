@@ -3,6 +3,72 @@
 // Manual additions: follow the same object structure and add to the top.
 const DIGESTS = [
   {
+    "id": "11-23-2026",
+    "date": "November 23, 2026",
+    "title": "LP Mastermind\nMarket Update",
+    "subtitle": "What moved this week, what it means for your ranges, and what's worth talking about.",
+    "snapshot": [
+      {
+        "label": "BTC",
+        "value": "-5.1%"
+      },
+      {
+        "label": "ETH",
+        "value": "-5.3%"
+      },
+      {
+        "label": "Volatility",
+        "value": "Steady slide, sharp headline shocks"
+      },
+      {
+        "label": "ETH Gas",
+        "value": "~$0.15"
+      }
+    ],
+    "intro": "BTC fell 5.1% and ETH fell 5.3% over the past 7 days, with stock market worries and ETF selling adding to the pressure. Hacks and a tech stock crash also pushed money around fast. This issue touches Correlation, Asset Selection, Volume, Range and TVL, because a falling market changes which of those matters most.",
+    "stories": [
+      {
+        "title": "Bitcoin ETF Outflows Hit $1.8 Billion -- Time to Check Your Correlation",
+        "body": "Spot bitcoin ETFs -- funds that hold real bitcoin and trade like stocks -- lost $1.8 billion in a week. Analysts call the outflows \"structural,\" meaning steady rather than a one-off, because investors expect another interest rate hike in December. When the market slides and you expect more of it, keep in mind how Correlation works. A BTC/ETH pair is highly correlated, meaning the two assets move together. If both fall 20%, your position falls the full 20%. A BTC/USDC pair has no such link, because half the position sits in a stablecoin (a token pegged to $1). If BTC falls 20%, the position drops roughly 10%. A skewed Range can soften a drop too. More room on the stablecoin side means less BTC held as price falls.",
+        "spark": "Look at your biggest position right now. Is it a correlated pair like BTC/ETH, or a pair with a stablecoin on one side? What made you pick that one for this market?"
+      },
+      {
+        "title": "Chainflip and Fusionist Hacks Show Why Asset Selection Matters",
+        "body": "Chainflip, a cross-chain swap protocol, disclosed the theft of 122.9 BTC, with total losses near $12 million. It offered the attacker a 10% bounty to return the rest by Monday. Separately, an exploit of $2 million on Fusionist's ACE bridge turned into a $3.7 million free-for-all, as traders emptied the bridge. Asset Selection is market-cap rank, and the lower the number, the safer. Top-30 assets rarely get hit when a smaller bridge or protocol fails. When you LP into a token tied to a niche bridge, you risk holding a token that can lose most of its value in a day. A hack also brings a second effect. Bots, attackers and panicked holders all swap at once, so Volume rises. LPs in unrelated pools like ETH/USDC can earn extra fees while the chaos lasts.",
+        "spark": "When you last added liquidity, did you check the market-cap rank of both assets? Which of your current pairs would you be most surprised to see on a hack headline?"
+      },
+      {
+        "title": "Nvidia's 48% Crash Spills Into Crypto -- Is Today's Volume Normal?",
+        "body": "Tech stocks are buckling after Anthropic's IPO and a leadership crisis at Nvidia, which has dropped 48%. Bitcoin slipped below $60,000 at one point, and Decrypt reports experts disagree on whether this is a correction or a bust. Stress like this lifts trading Volume, which raises the APR (the yearly fee rate) Krystal shows. Krystal only shows today's Volume, though. That's where Average Volume (the 45-day average) helps. If today's Volume sits far above the 45-day average, today is the outlier. It will likely fall back, and the APR will drop with it. If the average and today are close, the APR is more likely to stay steady.",
+        "spark": "Pick one pool you hold. How does today's Volume compare with its 45-day average, and does the APR you see still look the same after that check?"
+      },
+      {
+        "title": "Ark Moves Into Anthropic Shares and Trims ETH Staking ETFs -- Watch TVL",
+        "body": "Ark Invest bought 1.64 million Anthropic shares, worth $145.9 million, since the IPO last Thursday. It also trimmed its Ethereum and Solana Staking ETF holdings. Money is moving out of crypto products and into other assets. For LPs, this is a TVL story. TVL is the total dollars deposited in a pool, and APR is essentially Volume divided by TVL. If capital leaves a pool, TVL shrinks. The same Volume is then split among fewer LPs, so APR can rise. A thinner pool also takes less money to move around, so one big deposit or withdrawal can swing the APR fast. Keep in mind that a shrinking pool is not automatically a better one.",
+        "spark": "Have you seen TVL in any of your pools shrink lately? Did your APR move with it, and what did you do about it?"
+      },
+      {
+        "title": "Trump's Second Memecoin Dinner With TRUMP Down 99% -- The Chart Tells the Story",
+        "body": "Trump is hosting a second memecoin dinner tonight, with guests like Floyd Mayweather and Kevin O'Leary. The TRUMP token is down 99% from its peak. That brings us to The Chart. It asks two questions. First, has the asset shown a healthy history of ups and downs, or has it mostly fallen? Second, is price near the top of its history? A 99% drop leaves the first question with a poor answer. Events can spark short bursts of Volume, but that does not fix a chart that has only fallen. If you LP into a token like this, you risk holding mostly the falling asset as it declines. A token far outside the top 100 also weakens Asset Selection.",
+        "spark": "When you hear hype around a token, what is the first thing you check on its chart? How far back do you look?"
+      }
+    ],
+    "featured": {
+      "storyIndex": 0,
+      "fromMember": false,
+      "question": "Markets are sliding and ETF money is leaving. For a BTC position, which setup limits how much a further 20% drop hurts?",
+      "choices": [
+        "BTC/ETH correlated pair",
+        "BTC/USDC pair, centered range",
+        "BTC/USDC pair, skewed to the USDC side"
+      ],
+      "variable": "Correlation",
+      "workedAnswer": "One way to think about it is to start with Correlation. In a BTC/ETH pair, both assets tend to fall together, so a 20% drop in both leaves the position down about 20%. In a BTC/USDC pair, half the money sits in a stablecoin, so the same BTC drop hurts roughly half as much. Range placement then changes how much BTC you hold as price falls. A skewed range holds less BTC on the way down, but it also gives up some of the upside if price rises. The answer depends on how much of the move you want to capture versus how much you want to protect."
+    },
+    "closing": "What are you watching going into next week? Drop your current setups, pairs, and range thoughts in the group.",
+    "publishAt": "2026-11-23T09:00:00-08:00"
+  },
+  {
     "id": "11-09-2026",
     "date": "November 09, 2026",
     "title": "LP Mastermind\nMarket Update",
