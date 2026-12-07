@@ -1,72 +1,66 @@
 {
   "pending": {
     "digest": {
-      "id": "11-30-2026",
-      "date": "November 30, 2026",
+      "id": "12-07-2026",
+      "date": "December 07, 2026",
       "title": "LP Mastermind\nMarket Update",
       "subtitle": "What moved this week, what it means for your ranges, and what's worth talking about.",
       "snapshot": [
         {
           "label": "BTC",
-          "value": "-3.1%"
+          "value": "-18.6%"
         },
         {
           "label": "ETH",
-          "value": "-3.7%"
+          "value": "-9.6%"
         },
         {
           "label": "Volatility",
-          "value": "Slow drift lower, sharp spikes in smaller tokens"
+          "value": "Sharp drop, fearful and fast"
         },
         {
           "label": "ETH Gas",
-          "value": "~$0.10"
+          "value": "~$0.30"
         }
       ],
-      "intro": "BTC and ETH both slid a few percent over the past seven days, while smaller tokens saw much sharper moves. That mix is a good week to practice four variables: Correlation, Asset Selection, Average Volume, and Range. Each story below shows how one of them changes what happens to a position when the market gets shaky.",
+      "intro": "This was a hard week for price. BTC fell 18.6% and ETH fell 9.6% over seven days, driven by ETF selling and a wave of news about weak cryptography. Today's stories touch Correlation, Average Volume, Asset Selection, Range and Market Sentiment, the variables that matter most when price moves fast.",
       "stories": [
         {
-          "title": "Record ETF Outflows: Which Pair Type Fits a Slipping Market?",
-          "body": "U.S. spot Bitcoin ETFs -- funds that hold actual Bitcoin and trade on stock exchanges -- shed about $5.5 billion in November. That beats June's record of $4.51 billion, and Friday marked an eighth straight day of outflows. BTC and ETH slipped about 3% over seven days. When the market drifts down and you are not sure it will turn, keep in mind how Correlation works. In a BTC/ETH pair (two assets that tend to move together), both sides fall at once, so a 20% drop in both means about a 20% drop in your position. In a BTC/USDC pair, only the BTC half falls, so the same 20% drop costs you about 10%. Range matters too. A wider range keeps you earning fees through bigger swings. A narrow range can leave you holding 100% of the falling asset once price exits the bottom.",
-          "spark": "Look at one of your open positions. Is it a correlated pair or a pair with USDC on one side, and does that match what you expect from the market over the next few weeks?"
+          "title": "ETFs Shed $1.8B and BTC Falls 18.6%: Which Pair Type Took the Hit?",
+          "body": "Spot bitcoin ETFs -- funds that hold real BTC and trade like stocks -- lost $1.8 billion in net outflows this week. That is the second-largest weekly outflow on record. BTC fell 18.6% to $48,380 and ETH fell 9.6% to $1,511. This is where Correlation matters. Correlation measures how closely two assets move together, from +1 (in step) to -1 (opposite). If you hold a BTC/ETH pair and both fall 20%, your position falls about 20% too, plus the fees you earned. If you hold BTC/USDC with a centered range, about half your money sits in dollars, so the same 20% drop costs you closer to 10%. Keep in mind that a correlated pair amplifies the move in both directions. When the market looks like it is heading down, a pair with lower correlation is one way to soften the fall. The non-obvious second variable is Market Sentiment. When the Coin Market Cap Fear and Greed gauge hits extreme fear, markets have often turned back around, so it is worth checking before you decide how long to stay defensive.",
+          "spark": "Which pairs are you in right now, and what is each one's correlation? How much did each position move this week compared with the 18.6% BTC drop?"
         },
         {
-          "title": "WLFI Hits a Record Low: Is Today's Volume the Outlier?",
-          "body": "WLFI, the token of the Trump-backed World Liberty project, fell to a record low. The drop came hours after the project defended a loan on a protocol co-founded by its CTO. Heavy selling on Binance pushed the price down, and the project's USD1 stablecoin briefly depegged -- slipped off its $1 target. This is an Asset Selection lesson. The lower a token ranks by market cap, the more exposed it is to sudden drops, and a stablecoin from a smaller issuer can lose its peg. The second variable is Average Volume. Panic days send trading volume far above normal, and Krystal shows only today's number, so the APR (the yearly fee rate your position earns) looks huge. If the 45-day average is much lower, today is the outlier. Volume tends to fall back to the average, and the APR falls with it.",
-          "spark": "Think about one pool you hold. Is today's volume close to its 45-day average, or far above it? What would each answer tell you about next week's APR?"
+          "title": "Panic Volume Inflates Today's APR: Check the 45-Day Average",
+          "body": "Bitcoin holders locked in a record $9 billion in losses in just two days, according to Decrypt. Sellers rushed out, and swap activity jumped. Krystal, the site we use to find opportunities, shows only today's Volume (buys and sells over 24 hours). It works out APR from that number, and APR is essentially Volume divided by TVL, or the total dollars deposited in the pool. A spike like this makes APR look huge. Average Volume, the trailing 45-day average, is the outlier detector. When today's Volume sits far above the average, Volume tends to fall back toward the average, and the APR falls with it. When the average and today's number are close, the APR is more likely to stick. Next time you see a big APR on a pool this week, compare the two numbers before deciding what the APR is worth.",
+          "spark": "Pick one pool you are watching. How far does its 24-hour Volume sit from its 45-day average, and does that change how you read its APR?"
         },
         {
-          "title": "Who Owns Tether? A Stablecoin Range Question",
-          "body": "The Financial Times reports that Russian venture capitalist Bezrodnykh is a multibillion-dollar stakeholder in Tether, the company behind the USDT stablecoin. They invested around 2017 and were previously an executive and minority shareholder at the Russian cybersecurity firm Kaspersky Lab. The report does not say USDT's peg is at risk. It does remind us that Asset Selection covers who stands behind a stablecoin, not just its market-cap rank. Range is the second variable. A narrow range around $1 on a stablecoin pair earns a higher APR, but only while price stays inside it. If a peg slips outside your band, you end up holding 100% of the weaker side. A wider band earns less but keeps you in range through a wobble.",
-          "spark": "If you hold a stablecoin pair, how wide is your range around $1? What would make you comfortable going narrower or wider?"
+          "title": "Tornado Cash Users Told to Withdraw: Why Asset Selection Matters",
+          "body": "The Ethereum Foundation said BN254, a cryptographic curve (a math structure that keeps signatures secure) used by Tornado Cash and other privacy tools, is insecure even against ordinary attackers. It urged Tornado Cash users to calmly withdraw funds over the coming weeks. It also said regular ETH holders do not need to do anything. This is the same lesson as the bridge hack from a few weeks ago. Asset Selection, the market-cap rank of an asset, is our safety barrier. The problem sits in a specific tool, not in ETH itself. Positions in top-30 assets like ETH and BTC stay far from the blast radius. Holdings in niche privacy tokens or tools built on this curve do not. The second variable is Volume. When many users withdraw and move funds at once, swap activity can rise in mainstream pools. That can mean extra fees for LPs in unrelated pairs, though it is worth checking against the 45-day average before counting on it.",
+          "spark": "Look at both assets in your largest position. What is each one's market-cap rank, and what would you want to know about the tools or protocols behind them?"
         },
         {
-          "title": "Bank of Japan Studies Stablecoins: A Slow Volume Tailwind?",
-          "body": "Japan's central bank is exploring how blockchain-based money could work with conventional payment systems. Officials are weighing the risks of stablecoins against the benefits of faster settlement between banks. Nothing has launched, so this is a slow-moving story. It points toward more money moving on-chain over time. APR is essentially Volume divided by TVL, so more swaps help fee income, while more deposits in a pool spread those fees thinner. Pools with high TVL stay steadier when new money arrives. A $400K deposit barely changes a $50M pool, but it can flush the APR of a $500K pool.",
-          "spark": "Which of your pools have a stablecoin on one side, and how does the TVL in those pools compare to your ETH pools?"
-        },
-        {
-          "title": "Quantum Backup Plans: Why Asset Selection Includes the Plumbing",
-          "body": "LayerZero, a cross-chain messaging network, is building a hash-based prover -- the piece that proves a cross-chain message is valid. The goal is a second post-quantum path, meaning protection against future quantum computers, under different cryptographic assumptions. Separately, leading cryptography researchers launched a group for disclosing cryptographic breaks. Steve Weis, an Anthropic engineer who drew attention to it, said the lab did not form the group. None of this signals a problem today. It does show why Asset Selection matters. Tokens in the top 30 by market cap carry the lowest risk of something going wrong. A bridged token -- a copy of an asset moved across chains -- also carries the risk of the bridge behind it, which is how April's rsETH bridge exploit hurt only holders of that version.",
-          "spark": "Do you know which tokens in your pools are native to their chain and which were bridged from another chain? Where would you look to find out?"
+          "title": "Quantum Worries Move From Footnote to Roadmap: How Wide Is Your Range?",
+          "body": "Vitalik Buterin said the cryptography behind Ethereum's validators is no longer comfortably safe. Anthropic and OpenAI said the weaknesses their models found are not an immediate threat and do not affect post-quantum standards. Ripple moved its quantum-safe plan for XRP up to a top priority for 2027. Saylor said Bitcoin stays secure and hinted at more BTC buys. The facts are still moving, and headlines like these keep Market Sentiment shaky. That matters for Range. A narrower range earns a higher APR, but only while price stays inside it, and fast moves knock narrow ranges out quickly. A wider range earns a lower APR but stays in range longer and needs fewer rebalances. Take a position with a range of $1,400 to $1,600 on ETH. A 10% drop to about $1,360 would leave it out of range, with everything sitting in ETH as it keeps falling. A range of $1,200 to $1,800 would still be earning. Keep in mind that out of range means holding 100% of the asset that is going down.",
+          "spark": "How wide is your current range on your main pair, and how far below its lower edge is today's price? What would it take for you to widen it?"
         }
       ],
       "featured": {
         "storyIndex": 0,
         "fromMember": false,
-        "question": "Spot Bitcoin ETFs saw record outflows and BTC and ETH slipped about 3% this week. If you worry about further drops, which setup would you weigh to limit damage to your position?",
+        "question": "BTC fell 18.6% this week and the mood is fearful. For a position you plan to hold through more swings, which pair type fits better?",
         "choices": [
-          "BTC/ETH pair (correlated)",
-          "BTC/USDC pair (not correlated)",
-          "Same pair, wider range"
+          "Correlated pair, like BTC/ETH",
+          "Uncorrelated pair, like BTC/USDC"
         ],
         "variable": "Correlation",
-        "workedAnswer": "One way to think about it is through Correlation. In a BTC/ETH pair, both assets tend to fall together, so a 20% drop in both means about a 20% drop in your position, before fees. In a BTC/USDC pair, half the position is stable, so the same BTC drop costs about 10%, but you also capture only half of any rebound. A wider range on the same pair does not change its Correlation. It keeps you in range longer, so you keep earning fees through bigger swings. Which fits best depends on how sure you are about the market's direction and how much price exposure you want to carry."
+        "workedAnswer": "One way to think about it starts with Correlation. A pair like BTC/ETH moves together, so a drop hits both sides and you take most of the fall. A pair like BTC/USDC holds part of your money in dollars, so a drop costs you less, but you also capture less if price turns back up. The choice depends on how you read Market Sentiment, since extreme fear has often come before a turn. It also depends on Range, because a wider range keeps you earning fees longer in either pair. Your answer can reasonably change as the Fear and Greed gauge moves."
       },
-      "closing": "What are you watching going into next week? Share your current pairs, range widths, and whether this week's slide changed any of your setups.",
-      "publishAt": "2026-11-30T09:00:00-08:00"
+      "closing": "What are you watching going into next week? Drop your current pairs, range widths, and how this week's drop treated them in the group.",
+      "publishAt": "2026-12-07T09:00:00-08:00"
     },
-    "slack_ts": "1796031203.931039",
-    "generated_at": "2026-11-30T09:33:25.711647+00:00"
+    "slack_ts": "1796635989.694939",
+    "generated_at": "2026-12-07T09:33:10.834418+00:00"
   }
 }
