@@ -3,6 +3,66 @@
 // Manual additions: follow the same object structure and add to the top.
 const DIGESTS = [
   {
+    "id": "12-14-2026",
+    "date": "December 14, 2026",
+    "title": "LP Mastermind\nMarket Update",
+    "subtitle": "What moved this week, what it means for your ranges, and what's worth talking about.",
+    "snapshot": [
+      {
+        "label": "BTC",
+        "value": "+0.1%"
+      },
+      {
+        "label": "ETH",
+        "value": "-0.2%"
+      },
+      {
+        "label": "Volatility",
+        "value": "Calm, sideways"
+      },
+      {
+        "label": "ETH Gas",
+        "value": "~$0.10"
+      }
+    ],
+    "intro": "Lots of headlines, very little price movement. BTC and ETH both finished within a quarter of a percent of where they started, so ranges mostly stayed in place. This issue touches Range, Correlation, TVL, Volume, Average Volume and Asset Selection, because quiet weeks are a good time to think through how each one shapes your fee income.",
+    "stories": [
+      {
+        "title": "Nine Weeks Down, Then Flat: What a Sideways Week Does to Your Range",
+        "body": "Bitcoin ended a run of nine straight losing weeks. Spot Bitcoin ETFs -- funds that hold actual Bitcoin and trade like stocks -- took in $571 million, ending six weeks of outflows, and Strategy added another 500 BTC for about $24 million. Even so, BTC finished the week up just 0.1% and slipped back under $47,000. When price drifts sideways, a narrow Range keeps earning fees the whole time, but keep in mind that the higher APR only lasts while price stays inside it. The Coin Market Cap sentiment reading is a quick check on how long the quiet might last: neutral tends to go sideways, while extreme fear or extreme greed tend to come before a turn.",
+        "spark": "Open your BTC or ETH position. How wide is your Range this week, and what is the Coin Market Cap sentiment reading telling you about how long price may stay inside it?"
+      },
+      {
+        "title": "A Big ETH Buyer Shows Up: Skew the Range or Switch the Pair?",
+        "body": "Bitmine -- a company that holds ETH as a treasury asset -- bought another 7,578 ETH and repurchased $121 million of its own shares. It now holds about 6.11 million ETH, with 5.23 million of that staked (locked up to earn rewards). Chairman Tom Lee said the risk-asset selloff is 'largely behind us.' That is his view, and ETH itself finished the week down 0.2%. If you share his view, keep in mind two levers. First, you can skew your Range, which means leaving more room above the current price than below it. That keeps more of your position in ETH as price climbs, so you capture more of the rise. Second, you can use a Correlation-based choice: a correlated pair (two assets that move together, like ETH/BTC) rises on both sides at once, so you capture the full move instead of about half. These are alternatives, not additions. One is a choice about which pair you hold, the other is how you set the range inside it. Both together only pay off if your view is narrower, like 'ETH rises AND beats BTC.' The same correlated pair also amplifies a drop, so the choice runs both ways.",
+        "spark": "Suppose you feel confident ETH will rise. To capture more of that rise, would you skew your ETH/USDC range upward, or switch to a correlated pair like ETH/BTC?"
+      },
+      {
+        "title": "Kraken Lets You Borrow Against Bitcoin: Watch TVL and Volume",
+        "body": "Kraken launched Onchain Borrow, which lets users borrow USDC against their bitcoin without selling it. If some of that borrowed USDC lands in liquidity pools, TVL -- the total dollars deposited in a pool -- rises. APR is essentially Volume divided by TVL, so more deposits with the same swap volume means each LP earns a smaller slice. A deep pool absorbs that easily, while a small pool can see its APR drop fast. The second variable is Volume. If BTC falls, loans backed by it can be liquidated (sold automatically to repay the loan), and those forced sales create swap volume in bursts. That is why it helps to check Average Volume before trusting a high daily APR on Krystal.",
+        "spark": "Pick one pool you are in on Krystal. What is its TVL today, and roughly how would the APR change if TVL doubled while volume stayed the same?"
+      },
+      {
+        "title": "Bamboo Freezes Withdrawals: What Asset Selection Does and Does Not Cover",
+        "body": "Crypto app Bamboo halted withdrawals after entering voluntary administration -- a formal process where outside administrators take over a struggling company -- leaving $18.4 million of user funds at stake. It pointed to pressure from a service provider's insolvency and a market downturn. Separately, Etherscan said attackers used two Microsoft flaws on some of its servers, and it is still working out the scope. Asset Selection -- the market-cap rank of each asset, where a lower number is safer -- protects against problems with a specific token, like a hacked or fake version. It does not cover money held on a company's platform that stops withdrawals. TVL adds a second layer: a deep pool is the first safety filter for how well a position handles stress, but it does not fix where your funds are held. It is a good habit to double-check links and approval prompts when a tool like a block explorer reports a security incident.",
+        "spark": "For each pair you LP in, what is the market-cap rank of both assets, and is the position sitting in your own wallet or on an app?"
+      }
+    ],
+    "featured": {
+      "storyIndex": 1,
+      "fromMember": false,
+      "question": "Suppose you feel confident ETH will rise. To capture more of that rise, would you skew your ETH/USDC range upward, or switch to a correlated pair like ETH/BTC?",
+      "choices": [
+        "Skew the ETH/USDC range upward",
+        "Switch to a correlated pair like ETH/BTC"
+      ],
+      "variable": "Correlation",
+      "workedAnswer": "One way to think about it: both choices aim at the same belief, but they work on different decisions. A skewed Range keeps more of your position in ETH as price rises, while a correlated pair puts both sides of the pool on the rise together. The pair choice depends on Correlation, and also on Asset Selection, since BTC and ETH both rank near the top. The skew depends on how much room you leave and how long price stays inside the range. If the market falls instead, a correlated pair falls on both sides, while a skewed range holds more ETH on the way down. Which fits depends on how specific your view is and how much downside you are comfortable carrying."
+    },
+    "closing": "What are you watching going into next week? Drop your current pairs, range widths, and what the sentiment reading is telling you in the group.",
+    "publishAt": "2026-12-14T09:00:00-08:00"
+  },
+  {
     "id": "12-07-2026",
     "date": "December 07, 2026",
     "title": "LP Mastermind\nMarket Update",
