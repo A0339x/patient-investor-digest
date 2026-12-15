@@ -3,6 +3,67 @@
 // Manual additions: follow the same object structure and add to the top.
 const DIGESTS = [
   {
+    "id": "12-21-2026",
+    "date": "December 21, 2026",
+    "title": "LP Mastermind\nMarket Update",
+    "subtitle": "What moved this week, what it means for your ranges, and what's worth talking about.",
+    "snapshot": [
+      {
+        "label": "BTC",
+        "value": "-6.1%"
+      },
+      {
+        "label": "ETH",
+        "value": "-5.1%"
+      },
+      {
+        "label": "Volatility",
+        "value": "Steady slide, one sharp drop"
+      },
+      {
+        "label": "ETH Gas",
+        "value": "~$0.15"
+      }
+    ],
+    "intro": "Prices slid for most of the week, and BTC and ETH fell by almost the same amount. That makes this a good week to look at Correlation, Range, and Asset Selection together. We'll also look at Volume and Average Volume, because headline-driven days can make a pool's fee income look better than it is. Market Sentiment shows up in the last story.",
+    "stories": [
+      {
+        "title": "Everything Fell Together: What Your Pair Type Passed On to You",
+        "body": "Bitcoin slid to about $44,000, its lowest level in nine days, as US and Asian stocks sold off and traders did year-end tax-loss harvesting -- selling coins that lost value so they can claim a tax deduction. Over seven days BTC is down 6.1% and ETH is down 5.1%. That is Correlation -- how closely two assets move together -- at work in a falling market. A BTC/ETH pair took the full drop on both sides. A BTC/USDC pair, with about half its value in USDC, took roughly half. If price falls below your range, the pool has already sold all its USDC and holds only BTC, so from there you carry the full drop.",
+        "spark": "Which of your current positions is in a correlated pair, and how far below price does your lower range edge sit?"
+      },
+      {
+        "title": "Stablecoin Deadline Clock: Circle Goes Quantum-Safe, OCC Opens Charters",
+        "body": "The OCC (the US national bank regulator) began taking stablecoin charter applications -- charter meaning a federal license to issue -- leaving issuers about five weeks before the GENIUS Act compliance deadline on January 18. Separately, Circle set a March 2027 target to make USDC and its core keys quantum-safe, meaning built to resist future computers powerful enough to break today's wallet encryption. Both stories point at the same thing: a stablecoin is only as safe as the company that issues it. That is Asset Selection, our market-cap rank safety barrier, applied to the stable side of a pair. Narrow ranges on stablecoin pairs earn more fees only while the peg holds. If you LP into a lower-ranked stablecoin to get a higher APR, you risk a depeg, which means the coin trades below $1 and your pool ends up holding the weaker coin. The narrower you go, the less room you have if that happens.",
+        "spark": "What rank and issuer sit behind the stablecoin in your most-used pair, and how narrow is that range?"
+      },
+      {
+        "title": "Bitmine Is One Weekly Buy From Its Own Cap",
+        "body": "Bitmine added 7,578 ETH this week and now holds 4.99% of all ETH supply. Chairman Tom Lee has vowed to stop buying at 5%, so the next weekly purchase may be the last. Steady buying from a large holder adds swap activity to ETH pools, and swap activity is Volume. Pool APR is essentially Volume divided by TVL, so if a big buyer steps away, Volume can thin out while TVL stays the same. That is where Average Volume, the 45-day average, helps. If today's Volume sits above the average, it may fall back toward it, and your APR would fall with it.",
+        "spark": "What is the 45-day average Volume on your main ETH pool, and how does it compare with today's number on Krystal?"
+      },
+      {
+        "title": "Satoshi Headlines Make Noise, and Noise Makes Outlier Days",
+        "body": "Jack Mallers came out against freezing Satoshi's roughly $47 billion bitcoin stash. A dormant whale -- a large holder whose coins sat untouched for years -- moved $186 million after six years. A streamer promised to unmask Satoshi, then backed off. None of this changes how an LP position works, but each headline can push traders into quick buying and selling for a day. Krystal only shows today's Volume, so a headline day can make a pool's APR look better than it is. Checking Average Volume tells you whether the pool earns that much on a normal day. Market Sentiment adds context. On the Coin Market Cap gauge, extreme fear has often come before a turn upward, so a deeply fearful reading is worth noting before you set a very tight range.",
+        "spark": "Did any of this week's headlines move Volume on a pool you watch, and was that day above or near its 45-day average?"
+      }
+    ],
+    "featured": {
+      "storyIndex": 0,
+      "fromMember": false,
+      "question": "BTC and ETH both fell over 5% this week. If you opened a new position now and another drop came, which setup would pass the least of it on to you?",
+      "choices": [
+        "Correlated pair like BTC/ETH",
+        "Half-stable pair like BTC/USDC, centered",
+        "Half-stable pair, range skewed toward USDC"
+      ],
+      "variable": "Correlation",
+      "workedAnswer": "One way to think about it starts with Correlation. A correlated pair like BTC/ETH takes the full drop on both sides, while a half-stable pair like BTC/USDC takes about half. Range then changes how much of the pool sits in the falling coin. A range skewed toward USDC puts less of the pool in BTC, and a wider range keeps you in range longer. What matters is how much you expect the market to keep falling. The pair you pick depends on whether you want to hold full exposure to a recovery or limit the damage from more downside."
+    },
+    "closing": "What are you watching going into next week? Drop your current pairs, range widths, and any Volume numbers you checked on Krystal in the group.",
+    "publishAt": "2026-12-21T09:00:00-08:00"
+  },
+  {
     "id": "12-14-2026",
     "date": "December 14, 2026",
     "title": "LP Mastermind\nMarket Update",
